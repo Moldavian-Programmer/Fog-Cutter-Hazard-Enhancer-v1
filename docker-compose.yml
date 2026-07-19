@@ -1,0 +1,11 @@
+services:
+  fog-cutter:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    command: >
+      --input data/videos/IMG_9848.mov
+      --output outputs/result.mp4
+      --resize-width 640
+      --no-show
